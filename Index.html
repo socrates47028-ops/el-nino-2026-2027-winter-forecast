@@ -1,68 +1,25 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Home | The Simple version of El Niño 2026 - 2027 winter weather forecast with a twist</title>
-<link href="fonts/fonts.css" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"></head><body>
-<nav><div class="in"><b><a href="index.html" style="text-decoration:none">The Simple version of El Niño 2026 - 2027 winter weather forecast with a twist</a></b><a href="index.html" aria-current="page">Home</a><a href="climate.html">Climate Zones</a><a href="simulator.html">Setup Simulator</a><a href="headlines.html">Regional Headlines</a><a href="outlook.html">Winter Outlook</a><a href="future.html">What's Next & Sources</a></div></nav>
-<header class="hero"><div class="wrap">
-<div class="issue-line"><span>ENSO Signal · A college weather journal</span><span>Winter 2026–27</span></div>
-<div class="journal-spread">
-<div id="basics"><h1>Winter starts in the Pacific</h1>
-<p class="lede">El Niño and La Niña are two sides of the same climate pattern. During El Niño, the surface of the central and eastern tropical Pacific is warmer than usual. During La Niña, it’s cooler.</p>
-<p>Most years, winds near the equator push warm surface water west toward Asia. When those winds ease, warm water spreads east: that’s El Niño. When they strengthen, more cold water rises near South America: that’s La Niña. The tropical rain belt shifts with the warm water. That shift can bend the jet stream, the ribbon of fast-moving air that steers winter storms across the United States. <a href="https://oceanservice.noaa.gov/facts/ninonina.html">See NOAA’s illustrated explanation.</a></p>
-<p class="project-note">An illustrative winter outlook for a college project, not an official forecast. <a href="climate.html#region-explorer">Choose a region</a> or <a href="future.html#about-project">meet the project team</a>.</p></div>
-<div class="ocean">
-<div class="toggle" role="group" aria-label="Pacific state">
-<button data-s="nino" aria-pressed="true">El Niño</button><button data-s="neutral" aria-pressed="false">Neutral</button><button data-s="nina" aria-pressed="false">La Niña</button></div>
-<svg viewBox="0 0 800 348" width="100%" role="img" aria-label="Diagram of equatorial Pacific">
-<defs><linearGradient id="sst" x1="0" x2="1"><stop id="s1" offset="0"/><stop id="s2" offset=".55"/><stop id="s3" offset="1"/></linearGradient>
-<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#f2f6f9"/></marker></defs>
-<text x="20" y="38" fill="#d5e0ea" font-size="28" font-weight="500">Asia / Australia (west)</text><text x="780" y="38" fill="#d5e0ea" font-size="28" font-weight="500" text-anchor="end">South America (east)</text>
-<g id="winds"></g>
-<ellipse id="cloud" cx="160" cy="162" rx="80" ry="24" fill="#cfe3f2" opacity=".9"/>
-<rect x="20" y="200" width="760" height="96" rx="10" fill="url(#sst)"/>
-<text id="cap" x="400" y="334" fill="#f2f6f9" font-size="28" font-weight="500" text-anchor="middle"></text>
-</svg>
-<p id="odesc" class="muted" style="margin:6px 0 0"></p>
-</div>
-</div>
-<aside class="margin-note"><b>How to read this project</b><p>The <a href="climate.html#landscapes">regional field guide</a> describes each area’s long-term climate. My <a href="#west-east">west-to-east winter outlook</a> asks what might depart from that baseline under <a href="#setup">this El Niño setup</a>. The <a href="headlines.html#verification">65–75% accuracy target</a> is a goal for later verification, not a measured result.</p></aside>
-</div></header><section id="compare"><div class="wrap">
-<div class="eyebrow">The usual pattern</div><h2>Where do winter storms tend to go?</h2>
-<div class="grid3">
-<div class="card w"><h3>El Niño</h3><p>More storms tend to cross the southern U.S. The northern states often have a milder winter.</p></div>
-<div class="card n"><h3>Neutral</h3><p>Neither Pacific phase dominates. There can still be cold snaps, blizzards and long spells of mild weather.</p></div>
-<div class="card c"><h3>La Niña</h3><p>The storm track often shifts north toward the Pacific Northwest. The southern states tend to be warmer and drier.</p></div>
-</div>
-<div class="tbl"><table>
-<tr><th>Typical U.S. winter signal</th><th>El Niño</th><th>La Niña</th></tr>
-<tr><td>Pacific jet stream</td><td class="w">Stronger, extended, shifted south</td><td class="c">Wavier, displaced north</td></tr>
-<tr><td>Southern tier (CA → FL)</td><td class="w">Wetter, stormier, cooler</td><td class="c">Drier, warmer</td></tr>
-<tr><td>Northern tier & Great Lakes</td><td class="w">Milder, less snow</td><td class="c">Colder, snowier</td></tr>
-<tr><td>Pacific Northwest</td><td class="w">Drier, milder</td><td class="c">Wetter, big mountain snow</td></tr>
-</table></div>
-<p class="muted">These are <a href="https://www.ncei.noaa.gov/access/monitoring/enso/us-influence/typical-patterns">typical winter patterns</a>, not a promise for any one year. “Above” or “below” average always means compared with what’s usual for that place and season.</p>
-</div></section><section id="setup"><div class="wrap">
-<div class="eyebrow">My 2026–27 setup</div><h2>What if El Niño fades early?</h2>
-<p class="lede">I wouldn’t use one past El Niño winter as a template. A strong event that lasts through February can keep favoring the southern storm track. My forecast starts with a strong event but takes a different turn: I expect it to fade quickly, pass through the lower end of moderate, and enter weak El Niño territory in the second half of winter. Near-neutral conditions by spring are a possibility, not a result we already know.</p>
-<div class="grid3">
-<article class="card"><h3>Another Pacific pattern</h3><p>The video briefing pairs El Niño with a negative Pacific Decadal Oscillation (PDO), a pattern of ocean temperatures farther north. I use that pairing as a reason not to copy the usual El Niño map, especially across the Rockies and Plains.</p></article>
-<article class="card"><h3>When Atlantic winds slow</h3><p>I’m allowing for stretches with a negative North Atlantic Oscillation (NAO). High pressure near Greenland can slow the usual west-to-east flow, giving cold air a chance to linger in the eastern U.S. That matters if a wet storm arrives before the cold moves out. <a href="https://ecowatch.noaa.gov/thematic/climate-indices">NOAA on the NAO</a>.</p></article>
-<article class="card"><h3>A wind high above the equator</h3><p>My setup also assumes a westerly phase of the Quasi-Biennial Oscillation (QBO): winds high above the equator blow from the west. Historically, that phase tends to favor stronger winds around the Arctic high in the atmosphere. It’s a reason not to count on lasting cold, not a way to predict an individual snowstorm. <a href="https://www.climate.gov/news-features/blogs/polar-vortex/predicting-chances-polar-vortex-disruption-winter">NOAA on the QBO and polar vortex</a>.</p></article>
-</div><aside class="margin-note"><b>What changes for snow?</b><p>A weaker El Niño doesn’t make the Midwest or East Coast cold by itself. My call is a mild start, with better chances for individual winter storms later. A few snowy days can make a memorable February even if the whole winter finishes short of normal snowfall.</p></aside>
-</div></section><section id="west-east"><div class="wrap">
-<div class="eyebrow">Regional outlook · West to east</div><h2>Follow the winter storm track</h2>
-<p class="lede">Here’s how I read the regional outlook in my notes on <a href="https://www.youtube.com/live/-c4YdXZMdjw">Pat’s Path Predictor’s winter briefing</a>. The broad storm track comes from those notes. The faster fade, the timing of the cold and the Great Lakes snowfall caveat are my interpretation.</p>
-<div class="margin-note"><b>Pacific Northwest</b><p>I favor a milder, drier winter than usual around Seattle and Portland. I still expect rainy stretches, but with more storms taking a route into California, I’d look for longer breaks between them in Washington and Oregon.</p></div>
-<div class="margin-note"><b>California</b><p>I expect above-normal precipitation, especially from the Bay Area south toward Los Angeles. That doesn’t mean more snow at every elevation. During a warm Pacific storm, the elevation where rain turns to snow moves uphill: lower Sierra foothill towns that usually pick up some snow could get rain instead and finish below normal for snowfall. The very same storm could add to the snowpack high in the Sierra Nevada.</p></div>
-<div class="margin-note"><b>Rocky Mountains</b><p>The northern Rockies could finish with a thinner snowpack than usual. I’d put the central Rockies closer to average. Farther south, a storm crossing Arizona or New Mexico has a better chance to leave snow in the high country than in the desert valleys.</p></div>
-<div class="margin-note"><b>Great Plains</b><p>In the northern Plains, I expect a mild start before quick-moving Canadian storms bring shots of cold and snow. In the southern Plains, watch the Gulf moisture instead: a storm reaching Oklahoma with cold air already in place could bring snow, while warmer parts of Texas get thunderstorms.</p></div>
-<div class="margin-note"><b>Midwest &amp; Ohio Valley</b><p>After New Year’s, I’d watch Missouri, Illinois and Indiana for storms where Gulf moisture meets cold air. A low crossing the Ohio Valley could bring snow to its north and rain to its south.</p></div>
-<div class="margin-note"><b>Upper Great Lakes</b><p>From Duluth to Marquette, I expect a milder winter with less lake-effect snow than usual. If storms follow the Ohio Valley, most of their snow stays south of Lake Superior. A turn north through Wisconsin would give the Upper Lakes a better shot at a widespread snowfall.</p></div>
-<div class="margin-note"><b>Southern Great Lakes</b><p>For Chicago, South Bend and southwest Michigan, I expect a smaller snowfall shortfall than the warm start might suggest. A storm crossing the Ohio Valley can put northern Indiana on its cold, snowy edge. A turn toward Wisconsin instead favors a change to rain or a mix around southern Lake Michigan.</p></div>
-<div class="margin-note"><b>Lower Great Lakes</b><p>My seasonal snowfall call is <strong>15–20% below normal</strong>, or 80–85% of a typical winter’s total, with Detroit and Ann Arbor as my reference points. The key is where the jet stream steers the storms. If several cross the Ohio Valley while cold air holds over southeast Michigan, their northern snow bands could bring totals back near normal, especially in the second half of winter. A track west of Detroit brings more warm air and rain instead. Farther east, local lake-effect bands can give the Erie and Ontario shores different totals. <a href="headlines.html#lake-tracks">Compare the storm tracks.</a></p></div>
-<div class="margin-note"><b>Gulf Coast &amp; Southeast</b><p>I expect spells of Gulf rain and cooler weather across the Deep South. Most coastal storms in this setup would bring rain; farther inland, even a brief overlap with shallow cold air could turn that rain to ice.</p></div>
-<div class="margin-note"><b>Mid-Atlantic &amp; Northeast</b><p>From Washington, D.C., to Boston, a stormy forecast isn’t necessarily a snowy one. If Atlantic air pushes inland along I-95, the cities can get rain or a mix while the hills inland get snow. If cold air holds and a nor’easter tracks just offshore, those same cities could get heavy snow. That’s the second-half opportunity I see, not a guarantee of a snowy season. <a href="outlook.html#dc-storm">See the D.C. example.</a></p></div>
-<p><a class="read-on" href="headlines.html">Find your regional headline →</a> &nbsp;·&nbsp; <a href="outlook.html#forecast-review">Read my December forecast journal</a></p>
-</div></section><div class="wrap next"><span></span><a href="climate.html">Climate Zones →</a></div><footer><div class="wrap">A fictional educational forecast. Anomaly values are illustrative, not forecasts. All photos, data, videos and tools are credited in the <a href="future.html#works-cited">Works Cited</a>.</div></footer>
-<script src="main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Index.html - El Niño 2026 - 2027 winter weather forecast</title>
+<style>
+body{margin:0;background:#f7f4ee;color:#1d2a2a;font:17px/1.5 Georgia,serif}
+main{max-width:620px;margin:60px auto;padding:0 20px}
+h1{font-size:26px;margin:0 0 12px}
+a.btn{display:inline-block;background:#1f5c4a;color:#fff;padding:12px 20px;text-decoration:none;border-radius:4px;font-family:Arial,sans-serif}
+p small{color:#555}
+</style>
+</head>
+<body>
+<main>
+<h1>The Simple version of El Niño 2026 - 2027 winter weather forecast with a twist</h1>
+<p>Your download of <b>Index.html</b> should start on its own. If it doesn't, use the button.</p>
+<p><a class="btn" id="dl" href="download/Index.html" download="Index.html">Download Index.html (7 MB)</a></p>
+<p><small>After it downloads, double-click Index.html to open the full website offline. It opens on the Pokémon region section.</small></p>
+<p><small>Want to view it online instead? <a href="index.html">Open the website</a>.</small></p>
+</main>
+<script>setTimeout(function(){document.getElementById('dl').click()},400);</script>
+</body>
+</html>
