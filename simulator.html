@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Setup Simulator | The Simple version of El Niño 2026 - 2027 winter weather forecast with a twist</title>
+<link href="fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head><body>
+<nav><div class="in"><b><a href="index.html" style="text-decoration:none">The Simple version of El Niño 2026 - 2027 winter weather forecast with a twist</a></b><a href="index.html">Home</a><a href="climate.html">Climate Zones</a><a href="simulator.html" aria-current="page">Setup Simulator</a><a href="headlines.html">Regional Headlines</a><a href="outlook.html">Winter Outlook</a><a href="future.html">What's Next & Sources</a></div></nav>
+<section id="setup"><div class="wrap">
+<div class="eyebrow">Map room</div><h2>What changes when the Pacific changes?</h2>
+<p class="lede">The same ENSO phase can produce different winters depending on its strength and the background PDO. Pick a setup to see illustrative temperature and precipitation anomalies by U.S. region. Each trainer stays matched to its region's Köppen climate (see <a href="climate.html">Climate Zones</a>); the colors show how this winter departs from normal.</p>
+<div class="sim">
+<div class="ctrl">
+<h4>ENSO phase</h4><div class="row" data-k="phase"><button data-v="nino" aria-pressed="true">El Niño</button><button data-v="neutral">Neutral</button><button data-v="nina">La Niña</button></div>
+<h4>Strength</h4><div class="row" data-k="str"><button data-v="weak">Weak</button><button data-v="mod">Moderate</button><button data-v="strong" aria-pressed="true">Very strong</button></div>
+<h4>PDO background</h4><div class="row" data-k="pdo"><button data-v="neg" aria-pressed="true">Negative</button><button data-v="pos">Positive</button></div>
+<button id="preset" style="width:100%;background:var(--warm);color:#111;border:0;font-weight:700">Reset to 2026–27 setup</button>
+</div>
+<div class="panel">
+<div class="tabs ctrl" style="padding:0;border:0;background:none" data-k="var"><button data-v="t" aria-pressed="true">Temperature</button><button data-v="p">Precipitation</button></div>
+<div class="mapwrap"><svg id="map" viewBox="0 0 975 610" role="img" aria-label="Map of contiguous U.S. regions colored by anomaly, with a trainer in each region"></svg><div class="maploading" id="mapmsg">Loading map…</div></div>
+<div class="regions" id="regions"></div>
+<p class="credit">Boundaries: U.S. Census Bureau via <a href="https://github.com/topojson/us-atlas">us-atlas</a>, drawn with <a href="https://d3js.org/">D3</a> and <a href="https://github.com/topojson/topojson-client">topojson-client</a>. Gen V (Black/White) trainer sprites © Nintendo / Game Freak, via <a href="https://play.pokemonshowdown.com/sprites/">Pokémon Showdown</a>; sprite list from <a href="https://archives.bulbagarden.net/wiki/Category:Generation_V_Trainer_sprites">Bulbagarden Archives</a>. Full list: <a href="future.html#works-cited">Works Cited</a>. Alaska and Hawaii not modeled. Fan demo, not affiliated.</p>
+<div class="legend"><span id="lo">Colder</span><div class="bar" id="bar"></div><span id="hi">Warmer</span></div>
+<div class="summary" id="sum"></div>
+</div></div>
+</div></section><div class="wrap next"><a href="climate.html">← Climate Zones</a><a href="headlines.html">Regional Headlines →</a></div><footer><div class="wrap">A fictional educational forecast. Anomaly values are illustrative, not forecasts. All photos, data, videos and tools are credited in the <a href="future.html#works-cited">Works Cited</a>.</div></footer>
+<script src="vendor/d3.min.js"></script><script src="vendor/topojson-client.min.js"></script><script src="data/states.js"></script><script src="main.js"></script></body></html>
