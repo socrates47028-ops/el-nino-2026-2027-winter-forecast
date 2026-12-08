@@ -153,4 +153,3 @@ nav .in{flex-wrap:wrap;white-space:normal;gap:8px 20px}nav .in>b{flex:0 0 100%;m
 .hl-cred a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 figcaption a{overflow-wrap:anywhere}
 .credit a,footer a{color:inherit}
-.reflection-slide{padding:clamp(24px,5vh,60px) 0}.reflection-slide .wrap{max-width:84ch}.reflection-slide h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;margin:.3em 0 .65em}.reflection-slide h2{font-size:clamp(1.35rem,2.4vw,2rem);margin:.85em 0 .3em}.reflection-slide p{font-size:clamp(1.05rem,1.4vw,1.35rem);line-height:1.5;margin:.5em 0}
